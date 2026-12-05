@@ -1,7 +1,7 @@
 name: iptv_player
 description: "Offline-first Flutter IPTV live-streaming app powered by iptv-org and media_kit."
 publish_to: 'none'
-version: 1.0.0+1
+version: 1.0.1+2
 
 environment:
   sdk: ^3.8.1
